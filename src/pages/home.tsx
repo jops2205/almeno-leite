@@ -19,15 +19,22 @@ export function Home() {
 					Marcar a sua consulta
 				</a>
 			</div>
-			<div className="bg-primary px-80 py-28">
-				<p className="max-w-5xl font-medium text-lg text-white">
+			<div className="space-y-4 bg-primary px-80 py-28">
+				<p className="max-w-4xl font-medium text-lg text-white">
 					Fundada em 1994, a Clínica Dr. Almeno Vieira Leite presta cuidados de
 					saúde especializados em regime de ambulatório no concelho de Vieira do
-					Minho, oferecendo um vasto conjunto de especialidades médicas e não
-					médicas, serviços e exames, tanto nas suas instalações como ao
-					domicílio, assegurando conforto e segurança, e afirmando-se, ao longo
-					de mais de 30 anos de experiência, como uma referência local no setor
-					da saúde.
+					Minho, oferecendo um vasto conjunto de serviços, incluindo consultas
+					de especialidade, análises clínicas, exames médicos e cuidados de
+					enfermagem.
+				</p>
+				<p className="max-w-4xl font-medium text-lg text-white">
+					A Clínica disponibiliza ainda um vasto leque de cuidados
+					domiciliários, todos os dias da semana, proporcionando um maior
+					conforto e bem-estar aos seus utentes e familiares.
+				</p>
+				<p className="max-w-4xl font-medium text-lg text-white">
+					A experiência desenvolvida no decorrer de mais de 30 anos, permitiu
+					elevar o seu nome como uma referência local no sector da saúde!
 				</p>
 			</div>
 			<div className="flex flex-col items-center gap-16 px-80 py-28 text-primary">
@@ -38,19 +45,19 @@ export function Home() {
 					<div className="flex flex-col items-center gap-2">
 						<FaClock className="size-12" />
 						<span className="max-w-2xs text-center font-medium text-xl">
-							Horário flexível e consultas sem demora
+							Horário alargado de atendimento
 						</span>
 					</div>
 					<div className="flex flex-col items-center gap-2">
 						<FaUserMd className="size-12" />
 						<span className="max-w-2xs text-center font-medium text-xl">
-							Equipa multidisciplinar ao seu serviço
+							Equipa multidisciplinar com mais de 40 profissionais
 						</span>
 					</div>
 					<div className="flex flex-col items-center gap-2">
 						<FaHandHoldingMedical className="size-12" />
 						<span className="max-w-xs text-center font-medium text-xl">
-							Aceitamos os principais seguros e subsistemas
+							Acordo com as principais seguradoras e subsistemas
 						</span>
 					</div>
 				</div>

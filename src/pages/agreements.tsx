@@ -81,12 +81,15 @@ export function Agreements() {
 					Acordos e Convenções
 				</h1>
 			</div>
-			<div className="bg-primary px-80 py-28">
-				<p className="max-w-5xl font-medium text-lg text-white">
-					Dispomos de acordos, convenções e condições especiais com os
-					principais seguros, subsistemas de saúde e diversas entidades,
-					garantindo aos beneficiários um acesso rápido e facilitado aos nossos
-					serviços.
+			<div className="space-y-4 bg-primary px-80 py-28">
+				<p className="max-w-4xl font-medium text-lg text-white">
+					Dispomos de acordos com as principais seguradoras, subsistemas de
+					saúde e equiparados.
+				</p>
+				<p className="max-w-4xl font-medium text-lg text-white">
+					Algumas consultas e atos médicos poderão não estar abrangidos. Em caso
+					de dúvida entre em contacto com a nossa equipa ou com a sua entidade
+					financiadora.
 				</p>
 			</div>
 			<div className="flex flex-col gap-12 px-80 py-28">

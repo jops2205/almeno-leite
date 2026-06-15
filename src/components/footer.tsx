@@ -14,8 +14,8 @@ export function Footer() {
 						<div>
 							<h2 className="mb-1 font-semibold">Morada</h2>
 							<p className="text-sm">
-								Avenida Professor Carlos Teixeira 42 Ed. Olmar, Vieira Do Minho
-								4850-524
+								Avenida Professor Carlos Teixeira, Ed. Olmar II, nº 42, 4850-524
+								Vieira do Minho
 							</p>
 						</div>
 						<div>
